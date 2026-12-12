@@ -1,0 +1,37 @@
+{
+  "contributions_1y": 1092,
+  "contributions_all": 1095,
+  "active_days_1y": 162,
+  "current_streak": 16,
+  "longest_streak": 36,
+  "pull_requests": 46,
+  "repos_contributed": 18,
+  "public_repos": 14,
+  "languages": [
+    [
+      "JavaScript",
+      4
+    ],
+    [
+      "Python",
+      4
+    ],
+    [
+      "TypeScript",
+      3
+    ],
+    [
+      "C",
+      1
+    ],
+    [
+      "Go",
+      1
+    ]
+  ],
+  "level": 23,
+  "xp": 1095,
+  "xp_floor": 1058,
+  "xp_next": 1152,
+  "synced": "2026-12-12 09:48 UTC"
+}
